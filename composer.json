@@ -1,0 +1,26 @@
+{
+    "name": "flashloan/blockchain-app",
+    "description": "Complete Flash Loan Blockchain Web Application",
+    "type": "project",
+    "require": {
+        "php": "^8.0",
+        "web3p/web3.php": "^0.1.4",
+        "guzzlehttp/guzzle": "^7.0",
+        "vlucas/phpdotenv": "^5.0",
+        "phpmailer/phpmailer": "^6.0",
+        "monolog/monolog": "^3.0",
+        "ext-pdo": "*",
+        "ext-json": "*",
+        "ext-curl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
